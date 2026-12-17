@@ -71,7 +71,7 @@ function Plot({ type, labels, data, backgroundColor }) {
         ],
       },
       options: {
-        maintainAspectRatio: false,
+        animation: false, maintainAspectRatio: false,
         plugins: { legend: { display: false } },
         ...(type === "bar"
           ? {
@@ -432,3 +432,4 @@ export default function Expenses() {
     </>
   );
 }
+
